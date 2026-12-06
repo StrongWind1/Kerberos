@@ -14,10 +14,10 @@
     "a11y": "node tools/require-site.js site && node tools/check-a11y.js site"
   },
   "devDependencies": {
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "jsdom": "^31.0.1",
     "pa11y": "^10.0.0",
-    "puppeteer": "^25.18.1",
-    "vnu-jar": "^26.11.17"
+    "puppeteer": "^26.0.0",
+    "vnu-jar": "^26.11.28"
   }
 }
